@@ -3,6 +3,9 @@ permalink: /about/
 title: "Sobre"
 ---
 
+**Este blog mudou para [rodrigoserradura.com/blog](https://rodrigoserradura.com/br/blog/).**
+{: .notice--info}
+
 Criei esse blog para trocar figurinhas sobre desenvolvimento de software.
 
 Tenho um enorme carinho pela linguagem Ruby, seu ecossistema e as pessoas que participam da comunidade. Ou seja, pode ter certeza que abordarei diferentes conteúdo envolvendo essa tecnologia incrível.

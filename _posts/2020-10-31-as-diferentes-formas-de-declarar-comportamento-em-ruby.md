@@ -9,7 +9,11 @@ tags:
   - orientação-a-objetos
   - programação-funcional
   - programação-procedural
+canonical_url: "https://rodrigoserradura.com/br/blog/as-diferentes-formas-de-declarar-comportamento-em-ruby/"
 ---
+
+**Este post tem uma versão atualizada.** Leia em [rodrigoserradura.com/blog](https://rodrigoserradura.com/br/blog/as-diferentes-formas-de-declarar-comportamento-em-ruby/), com o código testado no Ruby 4.0.
+{: .notice--info}
 
 - [Métodos globais](#métodos-globais)
   - [Reflexão: Como agrupar comportamentos quando só se usa métodos globais?](#reflexão-como-agrupar-comportamentos-quando-só-se-usa-métodos-globais)

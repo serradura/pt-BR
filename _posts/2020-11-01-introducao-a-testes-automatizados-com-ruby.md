@@ -7,7 +7,11 @@ tags:
   - ruby
   - tdd
   - testes
+canonical_url: "https://rodrigoserradura.com/br/blog/introducao-a-testes-automatizados-com-ruby/"
 ---
+
+**Este post tem uma versão atualizada.** Leia em [rodrigoserradura.com/blog](https://rodrigoserradura.com/br/blog/introducao-a-testes-automatizados-com-ruby/), com o código testado no Ruby 4.0.
+{: .notice--info}
 
 - [O que é TDD?](#o-que-é-tdd)
   - [Primeiro passo: <span style="font-weight: normal;">escrever um teste que irá falhar</span>.](#primeiro-passo-escrever-um-teste-que-irá-falhar)

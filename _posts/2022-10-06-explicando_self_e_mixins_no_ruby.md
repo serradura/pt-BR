@@ -9,7 +9,11 @@ tags:
   - mixin
   - module
   - ruby object model
+canonical_url: "https://rodrigoserradura.com/br/blog/explicando-self-e-mixins-no-ruby/"
 ---
+
+**Este post tem uma versão atualizada.** Leia em [rodrigoserradura.com/blog](https://rodrigoserradura.com/br/blog/explicando-self-e-mixins-no-ruby/), com o código testado no Ruby 4.0.
+{: .notice--info}
 
 - [O `self`](#o-self)
   - [Contexto? Escopo?](#contexto-escopo)

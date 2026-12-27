@@ -10,6 +10,9 @@ tags:
   - u-case
 ---
 
+Este texto é de 2022. O que existe hoje sobre B/CDD está em [bcdd.dev](https://bcdd.dev/br/), e as minhas palestras estão em [rodrigoserradura.com](https://rodrigoserradura.com/br/palestras/).
+{: .notice--info}
+
 - [B/CDD](#bcdd)
   - [Palestra: Business/Context Driven Development](#palestra-businesscontext-driven-development)
   - [Introducing B/CDD](#introducing-bcdd)

@@ -8,6 +8,9 @@ tags:
   - ruby
 ---
 
+Este texto é de 2020. Para instalar o Ruby hoje, siga [a minha série de setup para Windows 11, Ubuntu e macOS](https://dev.to/serradura/setup-ubuntu-para-desenvolver-com-ruby-rails-5g2l).
+{: .notice--info}
+
 - [Links para instalar Ruby/Rails](#links-para-instalar-rubyrails)
 - [Executando código Ruby](#executando-código-ruby)
 - [Concluindo](#concluindo)

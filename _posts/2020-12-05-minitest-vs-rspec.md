@@ -9,7 +9,11 @@ tags:
   - testes
   - minitest
   - rspec
+canonical_url: "https://rodrigoserradura.com/br/blog/minitest-vs-rspec/"
 ---
+
+**Este post tem uma versão atualizada.** Leia em [rodrigoserradura.com/blog](https://rodrigoserradura.com/br/blog/minitest-vs-rspec/), com o código testado no Ruby 4.0.
+{: .notice--info}
 
 - [Minitest](#minitest)
   - [Entendendo a implementação do módulo `Calc`](#entendendo-a-implementação-do-módulo-calc)

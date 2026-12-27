@@ -1,4 +1,6 @@
 main:
+  - title: "Blog novo"
+    url: https://rodrigoserradura.com/br/blog/
   - title: "Posts"
     url: /posts/
   - title: "Categorias"
