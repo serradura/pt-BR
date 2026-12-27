@@ -8,7 +8,11 @@ tags:
   - rails
   - bcdd
   - english
+canonical_url: "https://rodrigoserradura.com/blog/introducing-bcdd/"
 ---
+
+**This post moved.** Read the [updated version](https://rodrigoserradura.com/blog/introducing-bcdd/) on my new blog. There is also [a version in Portuguese](https://rodrigoserradura.com/br/blog/apresentando-o-bcdd/).
+{: .notice--info}
 
 - [The process](#the-process)
 - [The different stages/deliveries](#the-different-stagesdeliveries)

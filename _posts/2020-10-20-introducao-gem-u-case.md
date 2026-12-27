@@ -6,7 +6,11 @@ categories:
 tags:
   - ruby
   - u-case
+canonical_url: "https://rodrigoserradura.com/br/blog/introducao-gem-u-case/"
 ---
+
+**Este post tem uma versão atualizada.** Leia em [rodrigoserradura.com/blog](https://rodrigoserradura.com/br/blog/introducao-gem-u-case/), com o código testado no Ruby 4.0.
+{: .notice--info}
 
 - [Implementando algo do nosso dia dia](#implementando-algo-do-nosso-dia-dia)
   - [💡 Insight: Testes unitários](#-insight-testes-unitários)

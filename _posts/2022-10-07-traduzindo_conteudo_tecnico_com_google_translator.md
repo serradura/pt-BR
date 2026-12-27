@@ -9,6 +9,9 @@ tags:
   - learning
 ---
 
+Este texto é de 2022. Os meus textos novos saem em [rodrigoserradura.com/blog](https://rodrigoserradura.com/br/blog/).
+{: .notice--info}
+
 - [O problema](#o-problema)
 - [Uma solução: Extensão Google Tradutor](#uma-solução-extensão-google-tradutor)
   - [Link para instalação](#link-para-instalação)
